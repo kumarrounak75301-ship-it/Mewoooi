@@ -1,0 +1,1 @@
+worker: python combined_vip_bomber.py
